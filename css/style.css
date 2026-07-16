@@ -31,6 +31,7 @@ ul, ol { list-style: none; }
 em { font-style: normal; color: var(--rose-d); }
 .inner { max-width: 1040px; margin: 0 auto; padding: 0 26px; }
 .spbr { display: none; }
+.nb { white-space: nowrap; }
 
 /* ---- 画像プレースホルダー ---- */
 .imgPlaceholder {
@@ -371,6 +372,8 @@ img.portrait { width: 100%; aspect-ratio: 3/4; object-fit: cover; object-positio
   .secContact { padding: 96px 0; }
   .floatCta { display: block; }
   .heroBtns .btn { width: 100%; padding: 16px 20px; font-size: 14px; }
+  .btn { padding: 16px 20px; font-size: 14px; letter-spacing: .04em; }
+  .btn.lg { padding: 17px 18px; font-size: 14px; letter-spacing: .02em; }
 }
 @media screen and (max-width: 480px) {
   .lessonMenu { grid-template-columns: 1fr; max-width: 320px; margin: 0 auto; }
